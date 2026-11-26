@@ -494,6 +494,13 @@ h1 {
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.025);
   border-radius: 16px;
+    transition:
+        transform 0.25s,
+        border-color 0.25s;
+}
+.about-strength:hover{
+    border-color: rgba(193, 162, 250, 0.3);
+    transform: translateY(-2px);
 }
 .about-strength strong {
   color: #f6f2fb;
