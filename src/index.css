@@ -561,8 +561,8 @@ h1 {
   border-radius: 18px;
   padding: 24px;
   transition:
-    transform 0.25s,
-    border-color 0.25s;
+    transform 0.2s,
+    border-color 0.2s;
 }
 .skill-icon {
   font-size: 1.5rem;
@@ -612,9 +612,9 @@ h1 {
   flex-direction: column;
   gap: 20px;
   transition:
-    transform 0.22s ease,
-    border-color 0.22s ease,
-    background 0.22s ease;
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
 }
 .service-card.reveal.visible:hover {
   transform: translateY(-4px);
@@ -1035,6 +1035,9 @@ h1 {
   background: rgba(169, 134, 255, 0.055);
   transform: translateY(-2px);
 }
+.contact-card:hover .contact-card-copy strong {
+    color: var(--violet);
+}
 .contact-icon {
   width: 60px;
   height: 60px;
@@ -1059,6 +1062,7 @@ h1 {
   color: #f6f2fb;
   font-size: 1.03rem;
   font-weight: 650;
+  transition: color 0.2s ease;
 }
 .contact-location {
   display: flex;
