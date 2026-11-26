@@ -116,10 +116,16 @@ button {
   margin-top: 24px;
 }
 .about-facts > div {
-  padding: 17px 18px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  padding: 30px;
+  border-radius: 20px;
   background: rgba(255, 255, 255, 0.025);
+  transition:
+    transform 0.25s,
+    border-color 0.25s;
+}
+.about-facts > div :hover{
+    border-color: rgba(193, 162, 250, 0.3);
+    transform: translateY(-2px);
 }
 .eyebrow{
    color:var(--violet);
@@ -606,11 +612,11 @@ h1 {
   flex-direction: column;
   gap: 20px;
   transition:
-    transform 0.22s,
-    border-color 0.22s,
-    background 0.22s;
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    background 0.22s ease;
 }
-.service-card:hover {
+.service-card.reveal.visible:hover {
   transform: translateY(-4px);
   border-color: rgba(193, 162, 250, 0.34);
   background: linear-gradient(
