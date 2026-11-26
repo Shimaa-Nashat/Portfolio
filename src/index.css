@@ -572,8 +572,8 @@ h1 {
   letter-spacing: 0.1em;
   margin-bottom: 16px;
 }
-.skill-card:hover,
-.course-card:hover {
+.skill-card.reveal.visible:hover,
+.course-card.reveal.visible:hover {
   transform: translateY(-4px);
   border-color: rgba(193, 162, 250, 0.3);
 }
