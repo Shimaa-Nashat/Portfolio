@@ -662,6 +662,13 @@ h1 {
   gap: 14px;
   padding: 21px 0;
   border-bottom: 1px solid var(--line);
+  transition: 
+    transform 0.25s ease,
+    border-color 0.25s ease;
+}
+.approach-step.reveal.visible:hover {
+  border-color: rgba(193, 162, 250, 0.3);
+  transform: translateY(-2px);
 }
 .approach-step > span {
   color: var(--violet);
