@@ -119,6 +119,7 @@ button {
   padding: 30px;
   border-radius: 20px;
   background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--line);
   transition:
     transform 0.25s,
     border-color 0.25s;
