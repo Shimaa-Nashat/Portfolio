@@ -123,7 +123,7 @@ button {
     transform 0.25s,
     border-color 0.25s;
 }
-.about-facts > div :hover{
+.about-facts > div:hover{
     border-color: rgba(193, 162, 250, 0.3);
     transform: translateY(-2px);
 }
